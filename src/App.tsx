@@ -187,7 +187,7 @@ function App() {
       for (const [k, v] of Object.entries(profile))
         bundle["RianCAD/source/" + k] = v;
       bundle["RianCAD/SELECTED.txt"] = strToU8(
-        `${name} ${version}\\r\\n${repo} ${rev}`,
+        `${name} ${version}\r\n${repo} ${rev}`,
       );
       const url = URL.createObjectURL(
         new Blob([new Uint8Array(zipSync(bundle))], {
