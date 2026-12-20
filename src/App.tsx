@@ -158,6 +158,19 @@ function App() {
     window.scrollTo(0, 0);
   }
   async function download() {
+    // RianCAD Core uses the verified client package stored in /public.
+    // Other MCP server selections keep the existing generated-package flow.
+    if (id === "link") {
+      const a = document.createElement("a");
+      a.href = "/AutoCAD-Claude-Setup.zip";
+      a.download = "AutoCAD-Claude-Setup.zip";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      show("Next steps");
+      return;
+    }
+
     setBusy(true);
     try {
       const [base, profile] = await Promise.all([
@@ -174,7 +187,7 @@ function App() {
       for (const [k, v] of Object.entries(profile))
         bundle["RianCAD/source/" + k] = v;
       bundle["RianCAD/SELECTED.txt"] = strToU8(
-        `${name} ${version}\r\n${repo} ${rev}`,
+        `${name} ${version}\\r\\n${repo} ${rev}`,
       );
       const url = URL.createObjectURL(
         new Blob([new Uint8Array(zipSync(bundle))], {
