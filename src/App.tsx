@@ -281,8 +281,8 @@ function App() {
               </div>
               <div className="diagram">
                 <img
-                  src="assembly.png"
-                  alt="Technical assembly drawing — RianCAD for architects and civil engineers"
+                  src="/floor-plan-study.svg"
+                  alt="Architectural floor plan, elevations, dimensions and 3D building study"
                 />
                 <svg className="axis" viewBox="0 0 80 74">
                   <path
