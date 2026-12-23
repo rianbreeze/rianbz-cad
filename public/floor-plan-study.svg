@@ -1,81 +1,119 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">Architectural floor plan and 3D building study</title>
-<desc id="desc">A technical architectural presentation with a detailed residential floor plan, elevations, dimensions and an isometric building model.</desc>
+<title id="title">Residential architectural drawing sheet</title>
+<desc id="desc">A professionally drafted two-bedroom residence plan with room labels, dimensions, door swings, furniture, north arrow and a restrained architectural presentation layout.</desc>
 <defs>
-  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#d8d4cb" stroke-width="1"/></pattern>
-  <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d8dce0"/></linearGradient>
-  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7e7e8"/><stop offset="1" stop-color="#718b91"/></linearGradient>
-  <filter id="shadow" x="-20%" y="-20%" width="150%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#343a40" flood-opacity=".16"/></filter>
+ <pattern id="paperGrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d9d6ce" stroke-width=".65"/></pattern>
+ <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#c5c9c7" stroke-width="1"/></pattern>
+ <marker id="arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6" fill="none" stroke="#8b9694" stroke-width=".8"/></marker>
 </defs>
-<rect width="1200" height="760" fill="#f7f4ed"/>
-<rect width="1200" height="760" fill="url(#grid)" opacity=".65"/>
-<path d="M0 70H1200M0 690H1200" stroke="#c9c4b9" stroke-width="1.5"/>
-<path d="M0 0H150L0 150Z" fill="#f36a22" opacity=".92"/>
-<path d="M0 0H90L0 90Z" fill="#ff9a50"/>
-<g font-family="monospace" fill="#6c7378" font-size="15" letter-spacing="2">
-<text x="58" y="48">RIANCAD / ARCHITECTURAL STUDY</text><text x="1015" y="48">FIG. 02 — PLAN + MODEL</text>
+<rect width="1200" height="760" fill="#f5f3ed"/>
+<rect x="22" y="22" width="1156" height="716" fill="none" stroke="#b9beb9" stroke-width="1"/>
+<rect x="35" y="35" width="1130" height="690" fill="url(#paperGrid)" opacity=".48"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#293638">
+ <text x="62" y="72" font-size="13" letter-spacing="3" fill="#7c8986">RIAN / ARCHITECTURAL STUDIO</text>
+ <text x="62" y="112" font-size="29" font-weight="600" letter-spacing=".4">COURTYARD HOUSE</text>
+ <text x="63" y="137" font-size="11" letter-spacing="2" fill="#788480">SCHEMATIC DESIGN  /  RESIDENTIAL  /  02 BEDROOMS</text>
+ <path d="M62 155H1137" stroke="#aeb7b2"/>
+ <text x="64" y="190" font-size="12" font-weight="600" letter-spacing="1.8">01  GROUND FLOOR PLAN</text>
+ <text x="64" y="209" font-size="10" fill="#7c8986" letter-spacing="1">SCALE 1:100  ·  ALL DIMENSIONS IN MM</text>
 </g>
-<!-- floor plan -->
-<g transform="translate(58 130)" stroke="#343b40" stroke-linecap="square" stroke-linejoin="miter">
-<text x="0" y="-26" font-family="monospace" font-size="18" fill="#d95713" stroke="none" letter-spacing="2">GROUND FLOOR PLAN</text>
-<rect x="0" y="0" width="520" height="490" fill="#fffdf8" stroke="#30383d" stroke-width="9"/>
-<!-- internal walls -->
-<path d="M210 0V490M0 180H520M210 320H520M365 180V320M0 350H210M95 180V350" fill="none" stroke-width="7"/>
-<!-- openings/windows -->
-<path d="M42 0H150M255 0H330M402 0H492M0 55V135M520 42V132M28 490H145M280 490H420" stroke="#f36a22" stroke-width="10"/>
-<path d="M42 0H150M255 0H330M402 0H492M0 55V135M520 42V132M28 490H145M280 490H420" stroke="#fff" stroke-width="3"/>
-<!-- door swings -->
-<g fill="none" stroke="#7c858a" stroke-width="2.5">
-<path d="M210 95h-65a65 65 0 0 1 65-65M210 250h55a55 55 0 0 0-55-55M365 180h-52a52 52 0 0 1 52-52M95 350h48a48 48 0 0 0-48-48M210 390h-48a48 48 0 0 1 48-48"/>
+<!-- main plan walls and rooms -->
+<g transform="translate(115 250)" stroke="#293638" stroke-linecap="square" stroke-linejoin="miter">
+ <rect x="0" y="0" width="590" height="390" fill="#fffefa" stroke-width="12"/>
+ <!-- internal partitions -->
+ <path d="M220 0V150M220 215V390M220 150H590M220 275H590M395 150V275M0 225H220" fill="none" stroke-width="8"/>
+ <!-- wall poche -->
+ <path d="M0 0H590V390H0Z M12 12V378H578V12Z" fill="url(#hatch)" fill-rule="evenodd" stroke="none" opacity=".75"/>
+ <!-- redraw wall faces -->
+ <rect x="0" y="0" width="590" height="390" fill="none" stroke="#293638" stroke-width="12"/>
+ <path d="M220 0V150M220 215V390M220 150H590M220 275H590M395 150V275M0 225H220" fill="none" stroke="#293638" stroke-width="8"/>
+ <!-- window breaks / glazing -->
+ <g stroke="#668d91" stroke-width="5" fill="none">
+  <path d="M40 0H160M270 0H370M435 0H545M590 35V112M590 300V355M35 390H150M285 390H390M0 55V135"/>
+ </g>
+ <g stroke="#668d91" stroke-width="1.5"><path d="M40 -5V5M160 -5V5M270 -5V5M370 -5V5M435 -5V5M545 -5V5M585 35H595M585 112H595"/></g>
+ <!-- doors with swings -->
+ <g fill="none" stroke="#9a6b4d" stroke-width="1.8">
+  <path d="M220 150H165M165 150A55 55 0 0 1 220 95"/>
+  <path d="M395 150V205M395 205A55 55 0 0 0 450 150"/>
+  <path d="M220 275H170M170 275A50 50 0 0 1 220 225"/>
+  <path d="M395 275H345M345 275A50 50 0 0 1 395 225"/>
+  <path d="M0 225H48M48 225A48 48 0 0 0 0 177"/>
+ </g>
+ <!-- furniture living -->
+ <g fill="#e9e8e1" stroke="#8c9995" stroke-width="1.6">
+  <rect x="38" y="42" width="140" height="68" rx="5"/><path d="M48 52H168V67H48Z" fill="#fffefa"/>
+  <rect x="65" y="132" width="92" height="52" rx="3"/><circle cx="111" cy="158" r="12" fill="#f5f3ed"/>
+  <rect x="35" y="265" width="145" height="94" rx="4"/><path d="M45 275H170V300H45Z" fill="#fffefa"/>
+  <!-- dining -->
+  <rect x="280" y="45" width="82" height="52" rx="3"/><g fill="none"><circle cx="268" cy="71" r="10"/><circle cx="374" cy="71" r="10"/><circle cx="321" cy="32" r="10"/><circle cx="321" cy="110" r="10"/></g>
+  <!-- kitchen -->
+  <path d="M425 25H560V55H455V125H425Z"/><rect x="465" y="35" width="35" height="15" fill="#fffefa"/><circle cx="535" cy="40" r="8" fill="none"/>
+  <!-- bedrooms -->
+  <rect x="265" y="190" width="105" height="65" rx="3"/><path d="M274 198H361V218H274Z" fill="#fffefa"/><path d="M274 226H361" fill="none"/>
+  <rect x="265" y="300" width="125" height="72" rx="3"/><path d="M275 309H380V331H275Z" fill="#fffefa"/><path d="M275 339H380" fill="none"/>
+  <!-- bath fixtures -->
+  <rect x="430" y="175" width="55" height="40" rx="12"/><ellipse cx="457" cy="195" rx="17" ry="11" fill="#fffefa"/>
+  <rect x="515" y="175" width="45" height="40" rx="4"/><circle cx="537" cy="195" r="12" fill="#fffefa"/>
+  <rect x="430" y="230" width="120" height="32" rx="3"/><circle cx="490" cy="246" r="10" fill="#fffefa"/>
+ </g>
+ <!-- stair -->
+ <g fill="none" stroke="#7f8c88" stroke-width="1.5"><rect x="445" y="295" width="115" height="78"/><path d="M453 305H552M453 315H552M453 325H552M453 335H552M453 345H552M453 355H552M453 365H552"/><path d="M500 365V302M494 310L500 300L506 310"/></g>
+ <!-- labels -->
+ <g font-family="Arial,Helvetica,sans-serif" fill="#53615d" stroke="none" text-anchor="middle">
+  <text x="108" y="207" font-size="11" letter-spacing="1.2">LIVING</text>
+  <text x="321" y="137" font-size="11" letter-spacing="1.2">DINING</text>
+  <text x="503" y="145" font-size="11" letter-spacing="1.2">KITCHEN</text>
+  <text x="321" y="280" font-size="10" letter-spacing="1">BEDROOM 01</text>
+  <text x="327" y="383" font-size="10" letter-spacing="1">BEDROOM 02</text>
+  <text x="492" y="285" font-size="9" letter-spacing="1">BATH / WC</text>
+ </g>
+ <!-- dimension strings -->
+ <g fill="none" stroke="#87938f" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)">
+  <path d="M0 -38H590"/><path d="M-42 0V390"/>
+  <path d="M0 -18H220M220 -18H395M395 -18H590"/>
+ </g>
+ <g fill="#788581" font-family="Arial,Helvetica,sans-serif" font-size="10" stroke="none" text-anchor="middle">
+  <text x="295" y="-45">15 000</text><text x="110" y="-24">5 600</text><text x="307" y="-24">4 450</text><text x="492" y="-24">4 950</text>
+ </g>
+ <text x="-51" y="195" fill="#788581" font-family="Arial" font-size="10" text-anchor="middle" transform="rotate(-90 -51 195)" stroke="none">10 000</text>
 </g>
-<!-- furniture -->
-<g fill="#e9e6df" stroke="#8a9295" stroke-width="2">
-<rect x="28" y="35" width="130" height="95" rx="5"/><path d="M40 47h106v24H40z" fill="#fff"/>
-<rect x="250" y="35" width="120" height="82" rx="4"/><rect x="265" y="48" width="90" height="20" rx="3" fill="#fff"/>
-<rect x="385" y="210" width="105" height="85" rx="5"/><path d="M400 224h75v55h-75z" fill="#fff"/>
-<rect x="25" y="385" width="145" height="75" rx="4"/><path d="M38 396h118v48H38z" fill="#fff"/>
-<rect x="255" y="355" width="85" height="55" rx="4"/><path d="M297 345v75M245 382h105" fill="none"/>
-<circle cx="445" cy="90" r="36"/><path d="M445 54v72M409 90h72" fill="none"/>
+<!-- right column: elevation -->
+<g transform="translate(770 245)">
+ <g font-family="Arial,Helvetica,sans-serif" fill="#293638">
+  <text x="0" y="-40" font-size="12" font-weight="600" letter-spacing="1.8">02  SOUTH ELEVATION</text>
+  <text x="0" y="-20" font-size="10" fill="#7c8986" letter-spacing="1">MATERIAL + OPENING STUDY</text>
+ </g>
+ <path d="M0 190H350" stroke="#8e9995" stroke-width="1"/>
+ <path d="M25 75H320V190H25Z" fill="#e6e7e1" stroke="#293638" stroke-width="2.5"/>
+ <path d="M15 75L172 18L330 75Z" fill="#d6d9d2" stroke="#293638" stroke-width="2.5"/>
+ <path d="M15 75H330" stroke="#293638" stroke-width="5"/>
+ <g fill="#a9c0c0" stroke="#536b6b" stroke-width="2">
+  <rect x="48" y="94" width="82" height="78"/><rect x="153" y="94" width="65" height="78"/><rect x="244" y="94" width="48" height="78"/>
+ </g>
+ <g stroke="#f4f3ed" stroke-width="2"><path d="M89 94V172M48 133H130M185 94V172M153 133H218M268 94V172"/></g>
+ <path d="M25 180H320" stroke="#293638" stroke-width="5"/>
+ <g font-family="Arial" font-size="9" fill="#7c8986"><text x="0" y="210">0</text><text x="320" y="210" text-anchor="end">15 m</text></g>
 </g>
-<!-- stair -->
-<g stroke="#737c81" stroke-width="2" fill="none"><path d="M240 210h105v95H240zM250 220h85M250 232h85M250 244h85M250 256h85M250 268h85M250 280h85M250 292h85"/></g>
-<g font-family="monospace" font-size="13" fill="#626b70" stroke="none" text-anchor="middle">
-<text x="92" y="155">LIVING</text><text x="310" y="145">DINING</text><text x="450" y="315">KITCHEN</text><text x="105" y="475">BEDROOM</text><text x="297" y="440">BEDROOM</text>
+<!-- title block -->
+<g transform="translate(770 510)" font-family="Arial,Helvetica,sans-serif">
+ <path d="M0 0H350M0 1V160M350 0V160M0 160H350" fill="none" stroke="#aeb7b2"/>
+ <text x="15" y="27" font-size="10" fill="#7b8984" letter-spacing="1.5">PROJECT INFORMATION</text>
+ <text x="15" y="54" font-size="17" fill="#293638" font-weight="600">COURTYARD HOUSE</text>
+ <text x="15" y="75" font-size="10" fill="#788480">PRIVATE RESIDENCE  /  CONCEPT ISSUE</text>
+ <path d="M15 91H335" stroke="#c3c9c4"/>
+ <text x="15" y="112" font-size="9" fill="#788480" letter-spacing="1">DRAWING</text><text x="110" y="112" font-size="10" fill="#293638">A-101  /  PLAN + ELEVATION</text>
+ <text x="15" y="132" font-size="9" fill="#788480" letter-spacing="1">ISSUE</text><text x="110" y="132" font-size="10" fill="#293638">SD-02  ·  2026</text>
+ <text x="15" y="149" font-size="9" fill="#788480" letter-spacing="1">STATUS</text><text x="110" y="149" font-size="10" fill="#293638">DESIGN DEVELOPMENT</text>
 </g>
-<!-- dimensions -->
-<g stroke="#e66a2b" stroke-width="1.5" fill="none"><path d="M0 -28V-12M520 -28V-12M0 -20H520M-28 0H-12M-28 490H-12M-20 0V490"/></g>
-<g fill="#d95713" font-family="monospace" font-size="13"><text x="230" y="-31">15 000 mm</text><text x="-50" y="250" transform="rotate(-90 -50 250)">12 000 mm</text></g>
+<!-- north marker + footer -->
+<g transform="translate(1080 195)" font-family="Arial,Helvetica,sans-serif" fill="#53615d">
+ <text x="0" y="-12" font-size="10" text-anchor="middle" letter-spacing="1">N</text>
+ <path d="M0 0L-8 28L0 22L8 28Z" fill="#53615d"/><circle cy="31" r="2" fill="#53615d"/>
 </g>
-<!-- isometric model -->
-<g transform="translate(655 120)" filter="url(#shadow)">
-<!-- ground plane -->
-<path d="M10 405 260 275 520 405 265 550Z" fill="#e7e3d9" stroke="#b9b5ac" stroke-width="2"/>
-<path d="M45 405 260 295 485 405 265 525Z" fill="#f6f3ec" stroke="#b9b5ac"/>
-<!-- building mass -->
-<path d="M90 280 280 180 460 270 270 370Z" fill="#fff" stroke="#525b60" stroke-width="3"/>
-<path d="M90 280V420L270 520V370Z" fill="#cbd0d1" stroke="#525b60" stroke-width="3"/>
-<path d="M270 370V520L460 420V270Z" fill="#9ea8ab" stroke="#525b60" stroke-width="3"/>
-<!-- upper storey -->
-<path d="M125 170 280 88 425 165 270 250Z" fill="#fff" stroke="#525b60" stroke-width="3"/>
-<path d="M125 170V280L270 365V250Z" fill="url(#wall)" stroke="#525b60" stroke-width="3"/>
-<path d="M270 250V365L425 280V165Z" fill="#aab3b5" stroke="#525b60" stroke-width="3"/>
-<!-- roof -->
-<path d="M105 158 280 65 450 155 270 250Z" fill="#f9faf8" stroke="#4a5358" stroke-width="4"/>
-<path d="M150 155 280 88 410 155 270 224Z" fill="#e1e4e1" stroke="#a3abad" stroke-width="2"/>
-<!-- glass facade -->
-<g fill="url(#glass)" stroke="#48565c" stroke-width="3">
-<path d="M145 190 245 245V330L145 272Z"/><path d="M285 265 405 198V282L285 350Z"/>
-<path d="M110 300 245 375V455L110 380Z"/><path d="M290 390 435 310V390L290 470Z"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#7b8984" font-size="9" letter-spacing="1.3">
+ <text x="62" y="700">DESIGN STUDY  /  NOT FOR CONSTRUCTION</text>
+ <text x="1137" y="700" text-anchor="end">A-101     REV 02</text>
 </g>
-<g stroke="#f7f7f2" stroke-width="4" fill="none"><path d="M195 218V301M145 230 245 285M345 231V316M285 307 405 240M175 338V416M110 340 245 416M360 350V430M290 430 435 350"/></g>
-<!-- balconies and slabs -->
-<path d="M112 276 250 352 265 365 125 288Z" fill="#f5f5f0" stroke="#535d62" stroke-width="3"/>
-<path d="M270 350 430 262 447 272 285 365Z" fill="#f5f5f0" stroke="#535d62" stroke-width="3"/>
-<path d="M118 274 250 347M278 351 438 263" stroke="#7d898d" stroke-width="3"/>
-<!-- landscaping -->
-<g fill="#81917b" stroke="#5d6b5d" stroke-width="2"><circle cx="55" cy="390" r="22"/><circle cx="485" cy="365" r="26"/><circle cx="465" cy="450" r="18"/></g>
-<g fill="#a9b49d"><circle cx="48" cy="378" r="9"/><circle cx="67" cy="389" r="10"/><circle cx="478" cy="350" r="12"/><circle cx="495" cy="371" r="11"/></g>
-</g>
-<g font-family="monospace" font-size="15" fill="#687176"><text x="665" y="680">ISOMETRIC MASSING / EXTERIOR STUDY</text><text x="65" y="715">FLOOR PLAN · DIMENSIONS · ELEVATION · 3D MODEL</text></g>
-<path d="M650 700H1140" stroke="#e66a2b" stroke-width="3"/>
+<path d="M62 680H1138" stroke="#aeb7b2"/>
 </svg>
